@@ -1,1 +1,1 @@
-# CPU-Scheduling-Algo-Simulation
+# CPU-Scheduling-Algorithm-Simulation
